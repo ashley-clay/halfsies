@@ -1,0 +1,12 @@
+name: Something's broken
+description: "Tell us what went wrong"
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What happened?", description: "What you typed or tapped and what you expected. A screenshot helps." }
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes: { label: "Phone or computer, and which browser?", placeholder: "iPhone 15 with Safari" }
+    validations: { required: true }

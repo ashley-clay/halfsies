@@ -1,0 +1,19 @@
+name: Add my school
+description: "Send the official links and someone can add it"
+title: "Add school: "
+labels: [school]
+body:
+  - type: input
+    id: school
+    attributes: { label: "School" }
+    validations: { required: true }
+  - type: textarea
+    id: rooms
+    attributes: { label: "Rooms", description: "Links to the official pages with room and furniture sizes." }
+    validations: { required: true }
+  - type: input
+    id: rules
+    attributes: { label: "Rules", description: "Link to the official list of what's not allowed." }
+  - type: textarea
+    id: own
+    attributes: { label: "Did you measure a room yourself?", description: "Length and width, and where the door and window are. Leave out your room number." }
